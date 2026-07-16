@@ -1,0 +1,29 @@
+# ---- dependencies / build output ----
+node_modules/
+dist/
+.cache/
+
+# ---- secrets & environment ----
+.env
+.env.*
+*.pem
+*.key
+
+# ---- logs ----
+*.log
+npm-debug.log*
+yarn-*.log*
+
+# ---- OS / editor cruft ----
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.tmp
+.vscode/
+.idea/
+
+# ---- heavy source images (replaced by optimized .jpg / kept as optimized logo) ----
+# only navkalp-logo.png is needed; everything else was converted to lightweight JPGs
+public/assets/img/*.png
+!public/assets/img/navkalp-logo.png

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 230 290" width="230" height="290" role="img" aria-label="Navkalp">
+  <defs>
+    <linearGradient id="nk-green" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0" stop-color="#4e9e2e"/><stop offset="1" stop-color="#84c63c"/>
+    </linearGradient>
+    <linearGradient id="nk-blue" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2aa3e6"/><stop offset="1" stop-color="#1f63d6"/>
+    </linearGradient>
+    <linearGradient id="nk-yellow" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffd11a"/><stop offset="1" stop-color="#f6b500"/>
+    </linearGradient>
+  </defs>
+
+  <!-- cupped hands -->
+  <path d="M115 262 C70 268 30 232 38 178 C40 160 66 158 73 178 C83 214 98 234 116 240 Z" fill="url(#nk-green)"/>
+  <path d="M115 262 C160 268 200 232 192 178 C190 160 164 158 157 178 C147 214 132 234 114 240 Z" fill="url(#nk-green)"/>
+
+  <!-- blue M -->
+  <path d="M66 236 L66 120 L92 120 L115 174 L138 120 L164 120 L164 236 L142 236 L142 160 L118 212 L112 212 L88 160 L88 236 Z" fill="url(#nk-blue)"/>
+
+  <!-- dotted spine -->
+  <g fill="url(#nk-yellow)">
+    <circle cx="120" cy="158" r="2.6"/><circle cx="120" cy="146" r="3"/><circle cx="121" cy="134" r="3.3"/>
+    <circle cx="123" cy="122" r="3.4"/><circle cx="126" cy="110" r="3.4"/><circle cx="130" cy="99" r="3.2"/>
+    <circle cx="134" cy="89" r="2.9"/><circle cx="137" cy="80" r="2.5"/>
+  </g>
+
+  <!-- yellow leaping figure -->
+  <g fill="url(#nk-yellow)" stroke="url(#nk-yellow)" stroke-linecap="round">
+    <circle cx="156" cy="60" r="12" stroke="none"/>
+    <path d="M156 74 C164 90 165 116 156 138 C148 116 148 90 156 74 Z" stroke="none"/>
+    <path d="M157 86 L186 56" fill="none" stroke-width="9"/>
+    <path d="M154 92 L132 116" fill="none" stroke-width="8"/>
+    <path d="M157 135 L168 172" fill="none" stroke-width="8"/>
+    <path d="M153 135 L141 172" fill="none" stroke-width="8"/>
+  </g>
+</svg>

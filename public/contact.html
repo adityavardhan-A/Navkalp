@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Book an Assessment · Contact · Navkalp</title>
+<meta name="description" content="Book your physiotherapy assessment at Navkalp. Call, WhatsApp or fill the form — we confirm your slot fast.">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/app.css">
+<noscript><style>.rv,.reveal-word{opacity:1!important;transform:none!important}.preload{display:none}</style></noscript>
+</head>
+<body class="lock">
+<div class="preload"><div class="mark"></div><div class="pct">0%</div><div class="lbl">Loading</div></div>
+<div class="bg-aurora"></div><canvas id="webgl"></canvas><div class="bg-tint"></div><div class="grain"></div>
+
+<nav class="nav">
+  <a href="index.html"><img class="logo" src="assets/img/navkalp-logo.png" data-fallback="assets/img/navkalp-logo.svg" alt="Navkalp"></a>
+  <div class="links"><a href="index.html">Home</a><a href="about.html">About</a><a href="sports.html">Sports Physio</a><a href="services.html">Services</a><a href="contact.html" class="active">Contact</a></div>
+  <a class="btn btn-grad btn-sm mag" href="#book">Book Assessment</a>
+  <button class="menu-btn" aria-label="Menu">☰</button>
+</nav>
+
+<header class="hero" style="min-height:auto;padding:160px 0 50px"><div class="container center">
+  <span class="eyebrow rv">Begin</span>
+  <h1 class="display" style="font-size:clamp(40px,7vw,88px)">Start your <span class="g">recovery</span> today.</h1>
+  <p class="lead rv" style="text-align:center">Book a one-on-one assessment and get a clear plan on your first visit.</p>
+</div></header>
+
+<section style="padding-top:0"><div class="container">
+  <div class="grid g2" style="gap:22px;align-items:start">
+    <form id="book" class="glass lead-form rv" data-lead>
+      <h3>Book an Assessment</h3>
+      <p>We'll confirm your slot on WhatsApp.</p>
+      <input class="field" name="name" placeholder="Your name" required>
+      <input class="field" name="phone" type="tel" placeholder="Phone number" required>
+      <select class="field" name="concern">
+        <option value="">What's troubling you?</option>
+        <option>Sports injury / return-to-play</option><option>Back / Neck pain</option><option>Knee / Shoulder</option>
+        <option>Post-surgical rehab</option><option>Performance &amp; prevention</option><option>Other</option>
+      </select>
+      <button class="btn btn-grad mag" type="submit">💬 Book on WhatsApp →</button>
+      <div class="note">Or call us directly at +91 883 968 8659</div>
+    </form>
+
+    <div class="glass info rv" style="padding:30px">
+      <div class="row"><span class="ic">📍</span><div><b>Visit the Clinic</b><br>C-41, Gayatri Nagar, Shankar Nagar, Raipur, Chhattisgarh — 492001</div></div>
+      <div class="row"><span class="ic">📞</span><div><b>Call or WhatsApp</b><br>+91 883 968 8659</div></div>
+      <div class="row"><span class="ic">✉️</span><div><b>Email</b><br>care@navkalpphysio.com</div></div>
+      <div class="row"><span class="ic">🕒</span><div><b>Hours</b><br>Mon–Sat: 8:00 AM – 6:30 PM · Sun: Closed</div></div>
+      <a class="btn btn-glass mag" href="https://wa.me/918839688659" target="_blank" rel="noopener" style="width:100%;justify-content:center;margin-top:8px">💬 WhatsApp Chat</a>
+      <div style="border-radius:16px;overflow:hidden;margin-top:18px;min-height:220px;position:relative;border:1px solid rgba(255,255,255,.14)">
+        <iframe loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Clinic location" style="position:absolute;inset:0;width:100%;height:100%;border:0;filter:grayscale(.2) brightness(.9)"
+          src="https://www.google.com/maps?q=Shankar+Nagar+Raipur+Chhattisgarh+492001&output=embed"></iframe>
+      </div>
+    </div>
+  </div>
+</div></section>
+
+<footer class="footer"><div class="container">
+  <div class="cols">
+    <div><img class="logo" src="assets/img/navkalp-logo.png" data-fallback="assets/img/navkalp-logo.svg" alt="Navkalp" style="height:42px;margin-bottom:14px"><p style="max-width:340px">Elite-grade sports physiotherapy, personalised to you.</p></div>
+    <div><h4>Explore</h4><a href="index.html">Home</a><a href="about.html">About</a><a href="sports.html">Sports Physio</a><a href="services.html">Services</a></div>
+    <div><h4>Get in touch</h4><a href="tel:+918839688659">+91 883 968 8659</a><a href="https://wa.me/918839688659" target="_blank" rel="noopener">WhatsApp</a><a href="mailto:care@navkalpphysio.com">care@navkalpphysio.com</a></div>
+  </div>
+  <div class="bar">© <span id="year">2026</span> Navkalp. All rights reserved. · For general information only; not a substitute for professional diagnosis or treatment.</div>
+</div></footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/lenis/1.1.13/lenis.min.js"></script>
+<script src="assets/js/app.js"></script>
+</body>
+</html>

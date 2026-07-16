@@ -1,0 +1,10 @@
+{
+  "name": "navkalp-physiotherapy",
+  "version": "1.0.0",
+  "description": "Navkalp Physiotherapy — premium animated clinic website (zero-dependency Node static server).",
+  "private": true,
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  }
+}
